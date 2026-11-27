@@ -1,6 +1,6 @@
 # 👨‍💻 Vinícius Saes
 
-🎯 **Desenvolvedor de Software | Estudante de ADS | Apaixonado por Tecnologia**
+🎯 **Desenvolvedor de Software**
 
 📍 São Paulo, Brasil  
 📧 [E-mail](mailto:viniciusaesouza@gmail.com) | 🌐 [LinkedIn](https://www.linkedin.com/in/vinicius-saes) | 💻 [GitHub](https://github.com/ViniciuSaeSouza)
@@ -14,10 +14,6 @@ Sou um desenvolvedor de software em formação movido por desafios e pela vontad
 - 🎓 **Formação:**  
   - Análise e Desenvolvimento de Sistemas (FIAP, 2025)  
   - Publicidade e Propaganda (Mackenzie, 2020)
-
-- 💼 **Objetivo:**  
-  - Em busca do primeiro estágio em tecnologia para aplicar e expandir meus conhecimentos.
-
 ---
 
 ## 🚀 Habilidades Técnicas
@@ -71,16 +67,6 @@ Solução IoT para monitoramento em tempo real do consumo e qualidade da água, 
 ### ⚙️ [DevOps-Mottu](https://github.com/ViniciuSaeSouza/DevOps-Mottu)
 Projeto focado em práticas DevOps, automação de pipelines, integração contínua e infraestrutura como código.
 
----
-
-
-## 📚 Atualmente Aprendendo
-
-- Aprofundando em: Spring, .NET, DevOps
-- Explorando: Integração de sistemas, Cloud, Mobile
-- Disciplinas recentes: Arquiteturas Disruptivas (IoT, IA), Desenvolvimento Mobile, Bancos de Dados Avançados
-
----
 
 ## 🤝 Vamos Conectar?
 
